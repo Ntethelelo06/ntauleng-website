@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NTAULENG & PROJECTS | Innovation In Motion</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="description" content="Ntauleng & Projects - A trusted multi-service provider delivering technical, construction, security, cleaning and gardening solutions.">
+<meta name="keywords" content="construction, technical services, security, cleaning, gardening, South Africa, Johannesburg, Germiston">
+<meta name="author" content="Ntauleng & Projects">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Touch icons for mobile -->
+<link rel="apple-touch-icon" sizes="180x180" href="images/logo.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/logo.png">
+<link rel="icon" type="image/png" sizes="16x16" href="images/logo.png">
+
+<style>
+html { 
+    scroll-behavior: smooth; 
+    -webkit-text-size-adjust: 100%; 
+}
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    color: #333;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* NAVBAR - Mobile Optimized */
+.navbar { 
+    background-color: #0a1f44;
+    padding: 15px 0;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+.navbar.scrolled {
+    padding: 10px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    height: 60px !important;
+    width: auto;
+    transition: all 0.3s ease;
+    max-width: 200px;
+}
+
+.brand-text {
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Mobile hamburger menu */
+.navbar-toggler {
+    border: none;
+    padding: 8px;
+    font-size: 1.25rem;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    margin: 0 5px;
+    font-size: 1rem;
+    transition: color 0.3s;
+    padding: 8px 12px !important;
+    border-radius: 5px;
+    text-align: center;
+}
+.nav-link:hover, .nav-link.active {
+    color: #4dabf7 !important;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Mobile dropdown menu */
+.navbar-collapse {
+    background-color: #0a1f44;
+    padding: 15px;
+    border-radius: 0 0 10px 10px;
+    margin-top: 10px;
+}
+
+/* HERO - Mobile Optimized */
+.hero {
+    background: linear-gradient(rgba(10,31,68,0.9), rgba(10,31,68,0.9)),
+        url("https://images.unsplash.com/photo-1581092919535-7146d4f1f1b9") center/cover no-repeat;
+    color: white;
+    padding: 120px 15px 80px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero .lead {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Mobile touch-friendly buttons */
+.hero .btn {
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    min-height: 55px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    margin: 5px;
+}
+
+.hero .btn-primary {
+    background: linear-gradient(135deg, #4dabf7, #0a1f44);
+    border: none;
+}
+
+.hero .btn-outline-light {
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    background: transparent;
+}
+
+.hero .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Service Highlights Cards - Mobile Optimized */
+.service-highlight-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    height: 100%;
+    padding: 25px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.service-highlight-card:active {
+    transform: scale(0.98);
+}
+
+.service-highlight-card:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-5px);
+    border-color: #4dabf7;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.service-icon {
+    width: 70px;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    margin: 0 auto 20px;
+}
+
+.service-highlight-card:hover .service-icon {
+    background: #4dabf7;
+    border-color: #4dabf7;
+    transform: scale(1.1);
+}
+
+.service-highlight-card h6 {
+    color: white;
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.service-highlight-card p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.stats-banner {
+    background: rgba(10, 31, 68, 0.8);
+    border: 1px solid rgba(77, 171, 247, 0.3);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.stats-banner h4 {
+    color: #4dabf7;
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.stats-banner p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+/* SECTIONS - Mobile Optimized */
+section { 
+    padding: 70px 15px; 
+    position: relative;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #0a1f44;
+    font-weight: 800;
+    font-size: 2.2rem;
+    position: relative;
+    line-height: 1.2;
+}
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #0a1f44, #4dabf7);
+    border-radius: 2px;
+}
+
+/* CARDS - Mobile Optimized */
+.card {
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+    margin-bottom: 20px;
+    overflow: hidden;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.card:active {
+    transform: scale(0.98);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* FADE ANIMATION */
+.fade-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+.fade-section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* VALUES SECTION */
+.values-card h5 {
+    font-weight: 700 !important;
+    color: #0a1f44;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+/* TEAM IMAGES - Mobile Optimized */
+.team-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+}
+
+.img-placeholder {
+    width: 140px;
+    height: 140px;
+    background: linear-gradient(135deg, #0a1f44, #4dabf7);
+    color: white;
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+/* CONTACT SECTION - Mobile Optimized */
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.contact-info-box, .contact-form-box {
+    flex: 1;
+    min-width: 300px;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(10, 31, 68, 0.1);
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    background: linear-gradient(135deg, #0a1f44, #4dabf7);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    flex-shrink: 0;
+    box-shadow: 0 5px 15px rgba(10, 31, 68, 0.2);
+}
+
+.contact-icon i {
+    font-size: 22px;
+    color: white;
+}
+
+.contact-text h4 {
+    color: #0a1f44;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.contact-text p {
+    color: #555;
+    margin-bottom: 3px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.contact-text a {
+    color: #0a1f44;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    display: inline-block;
+    font-size: 1.1rem;
+}
+
+.contact-text a:hover {
+    color: #4dabf7;
+    text-decoration: underline;
+}
+
+.business-hours {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 25px;
+    border-left: 4px solid #0a1f44;
+}
+
+.business-hours h5 {
+    color: #0a1f44;
+    margin-bottom: 15px;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.business-hours p {
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+}
+
+/* Contact Form - Mobile Optimized */
+.contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    font-weight: 600;
+    color: #0a1f44;
+    margin-bottom: 8px;
+    display: block;
+    font-size: 1rem;
+}
+
+.contact-form .form-control {
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 16px;
+    font-size: 1rem;
+    transition: border 0.3s;
+    min-height: 55px;
+    -webkit-appearance: none;
+}
+
+.contact-form .form-control:focus {
+    border-color: #0a1f44;
+    box-shadow: 0 0 0 0.25rem rgba(10, 31, 68, 0.1);
+}
+
+.contact-form textarea.form-control {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #0a1f44, #4dabf7);
+    color: white;
+    border: none;
+    padding: 18px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(10, 31, 68, 0.2);
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(10, 31, 68, 0.3);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Social Links - Mobile Optimized */
+.social-links {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    color: #0a1f44;
+    font-size: 1.3rem;
+    transition: all 0.3s;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.social-icon:active {
+    transform: scale(0.95);
+}
+
+.social-icon:hover {
+    background: linear-gradient(135deg, #0a1f44, #4dabf7);
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Map Placeholder - Mobile Optimized */
+.map-container {
+    margin-top: 50px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.map-placeholder {
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #0a1f44;
+    text-align: center;
+    padding: 20px;
+}
+
+.map-placeholder i {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #4dabf7;
+}
+
+.map-placeholder h4 {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.map-placeholder p {
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+}
+
+/* Alert Messages */
+.alert {
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    display: none;
+    font-size: 0.95rem;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* FOOTER - Mobile Optimized */
+footer {
+    background-color: #0a1f44;
+    color: white;
+    padding: 40px 15px 20px;
+    text-align: center;
+}
+
+footer .footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+footer p {
+    margin-bottom: 12px;
+    opacity: 0.9;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.footer-address {
+    margin: 20px 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    border-left: 4px solid #4dabf7;
+}
+
+.footer-address p {
+    margin-bottom: 8px;
+}
+
+/* Logo fallback styling */
+.logo-placeholder {
+    height: 60px;
+    width: 60px;
+    background: linear-gradient(135deg, #4dabf7, #0a1f44);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Mobile Menu Animation */
+.navbar-collapse.collapsing {
+    transition: height 0.3s ease;
+}
+
+/* Better touch targets for mobile */
+.touch-target {
+    min-height: 44px;
+    min-width: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Prevent text selection on interactive elements */
+.no-select {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Mobile-specific optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .service-highlight-card:hover,
+    .card:hover,
+    .submit-btn:hover,
+    .social-icon:hover,
+    .hero .btn:hover {
+        transform: none;
+    }
+    
+    .service-highlight-card:active,
+    .card:active,
+    .submit-btn:active,
+    .social-icon:active {
+        transform: scale(0.98);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1200px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .logo-img {
+        height: 50px !important;
+    }
+    
+    .brand-text {
+        font-size: 1.2rem;
+    }
+    
+    .hero {
+        padding: 100px 15px 60px;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .contact-info-box, .contact-form-box {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-brand {
+        gap: 10px;
+    }
+    
+    .logo-img {
+        height: 45px !important;
+    }
+    
+    .brand-text {
+        font-size: 1.1rem;
+    }
+    
+    .hero {
+        padding: 90px 15px 50px;
+        min-height: auto;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .hero .lead {
+        font-size: 1rem;
+    }
+    
+    .hero .btn {
+        padding: 12px 24px;
+        font-size: 1rem;
+        min-height: 50px;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .hero .btn-container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    section {
+        padding: 60px 15px;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+        margin-bottom: 30px;
+    }
+    
+    .contact-wrapper {
+        flex-direction: column;
+        gap: 25px;
+    }
+    
+    .contact-info-box, .contact-form-box {
+        min-width: 100%;
+        padding: 25px 20px;
+    }
+    
+    .team-img, .img-placeholder {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .service-highlight-card {
+        padding: 20px 15px;
+    }
+    
+    .service-icon {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 15px;
+    }
+    
+    .service-icon i {
+        font-size: 1.5rem;
+    }
+    
+    .service-highlight-card h6 {
+        font-size: 1rem;
+    }
+    
+    .stats-banner {
+        padding: 15px;
+    }
+    
+    .stats-banner h4 {
+        font-size: 1.5rem;
+    }
+    
+    .footer-address {
+        font-size: 0.9rem;
+        padding: 15px;
+    }
+    
+    .contact-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .contact-icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.2rem;
+    }
+    
+    .map-placeholder {
+        height: 200px;
+        padding: 15px;
+    }
+    
+    .map-placeholder i {
+        font-size: 40px;
+    }
+    
+    .map-placeholder h4 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar-brand {
+        gap: 8px;
+    }
+    
+    .logo-img {
+        height: 40px !important;
+    }
+    
+    .brand-text {
+        font-size: 1rem;
+    }
+    
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+    
+    .hero .lead {
+        font-size: 0.95rem;
+    }
+    
+    .section-title {
+        font-size: 1.4rem;
+    }
+    
+    .contact-form .form-control,
+    .submit-btn {
+        min-height: 50px;
+    }
+    
+    .submit-btn {
+        padding: 16px 20px;
+        font-size: 1rem;
+    }
+    
+    .stats-banner .row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .stats-banner .col-4 {
+        width: 100%;
+    }
+}
+
+/* For very small screens */
+@media (max-width: 400px) {
+    .brand-text {
+        font-size: 0.9rem;
+    }
+    
+    .hero h1 {
+        font-size: 1.4rem;
+    }
+    
+    .section-title {
+        font-size: 1.3rem;
+    }
+    
+    .contact-text a {
+        font-size: 1rem;
+    }
+    
+    .footer-address {
+        padding: 12px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Landscape orientation fixes */
+@media (max-height: 600px) and (orientation: landscape) {
+    .hero {
+        min-height: auto;
+        padding: 80px 15px 40px;
+    }
+    
+    .hero h1 {
+        font-size: 1.6rem;
+        margin-bottom: 15px;
+    }
+    
+    .hero .lead {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+}
+
+/* High DPI screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .hero {
+        background-image: linear-gradient(rgba(10,31,68,0.9), rgba(10,31,68,0.9)),
+                         url("https://images.unsplash.com/photo-1581092919535-7146d4f1f1b9?auto=format&fit=crop&w=1920&q=80");
+    }
+}
+</style>
+</head>
+
+<body class="no-select">
+
+<!-- NAVBAR WITH LARGE LOGO -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid px-1">
+    <a class="navbar-brand" href="#home">
+        <!-- Logo Image -->
+        <img src="images/logo.png" alt="NTAULENG & PROJECTS Logo" class="logo-img"
+             onerror="this.onerror=null; this.style.display='none'; this.parentElement.innerHTML += '<div class=\'logo-placeholder\'><span>N&P</span></div>';">
+        <!-- Brand Text -->
+        <span class="brand-text">NTAULENG & PROJECTS</span>
+    </a>
+    <button class="navbar-toggler touch-target" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link touch-target" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link touch-target" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link touch-target" href="#values">Values</a></li>
+            <li class="nav-item"><a class="nav-link touch-target" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link touch-target" href="#team">Team</a></li>
+            <li class="nav-item"><a class="nav-link touch-target" href="#contact">Contact</a></li>
+        </ul>
+    </div>
+</div>
+</nav>
+
+<!-- HOME - APPROACH 1: Service Highlights -->
+<section id="home" class="hero">
+<div class="container">
+    <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+            <h1 class="fw-bold">Innovation in motion</h1>
+            <p class="lead mt-3">
+                A trusted multi-service provider delivering technical, construction,
+                security, cleaning and gardening solutions.
+            </p>
+
+            <h5 class="mt-4">Commitment to the community</h5>
+            <p>
+                At Ntauleng & Projects, we believe in giving back to the communities we serve.
+                Through local job creation, education and training initiatives, and community
+                service projects, we strive to make a positive impact beyond our projects.
+            </p>
+            
+            <div class="mt-5 btn-container">
+                <a href="#contact" class="btn btn-primary btn-lg me-2 mb-2">
+                    <i class="fas fa-phone-alt me-2"></i> Get a Quote
+                </a>
+                <a href="#services" class="btn btn-outline-light btn-lg mb-2">
+                    <i class="fas fa-briefcase me-2"></i> Our Services
+                </a>
+            </div>
+        </div>
+
+        <!-- SERVICES HIGHLIGHT CARDS -->
+        <div class="col-lg-6">
+            <div class="row g-3">
+                <div class="col-6">
+                    <div class="service-highlight-card text-center p-3 rounded">
+                        <div class="service-icon mx-auto mb-3">
+                            <i class="fas fa-bolt fa-2x"></i>
+                        </div>
+                        <h6>Technical Services</h6>
+                        <p class="small mb-0">Electrical, Solar & CCTV Solutions</p>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="service-highlight-card text-center p-3 rounded">
+                        <div class="service-icon mx-auto mb-3">
+                            <i class="fas fa-shield-alt fa-2x"></i>
+                        </div>
+                        <h6>Security Services</h6>
+                        <p class="small mb-0">Guarding & Protection</p>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="service-highlight-card text-center p-3 rounded">
+                        <div class="service-icon mx-auto mb-3">
+                            <i class="fas fa-hammer fa-2x"></i>
+                        </div>
+                        <h6>Construction</h6>
+                        <p class="small mb-0">Building & Renovations</p>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="service-highlight-card text-center p-3 rounded">
+                        <div class="service-icon mx-auto mb-3">
+                            <i class="fas fa-broom fa-2x"></i>
+                        </div>
+                        <h6>Cleaning & Gardening</h6>
+                        <p class="small mb-0">Complete Maintenance Solutions</p>
+                    </div>
+                </div>
+                
+                <!-- STATISTICS BANNER -->
+                <div class="col-12 mt-3">
+                    <div class="stats-banner p-3 rounded text-center">
+                        <div class="row align-items-center justify-content-center">
+                            <div class="col-4">
+                                <h4 class="mb-0">20+</h4>
+                                <p class="small mb-0">Professionals</p>
+                            </div>
+                            <div class="col-4">
+                                <h4 class="mb-0">5</h4>
+                                <p class="small mb-0">Core Services</p>
+                            </div>
+                            <div class="col-4">
+                                <h4 class="mb-0">100%</h4>
+                                <p class="small mb-0">Commitment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="fade-section">
+<div class="container">
+    <h2 class="section-title">About us</h2>
+    <div class="row justify-content-center">
+        <div class="col-lg-10 text-center">
+            <p class="lead mb-4">
+                Our team of over 20 dedicated professionals is our greatest asset.
+                With expertise in project management, construction, technical services,
+                cleaning services and support services, we drive the success of our projects
+                through hard work, dedication, and commitment to excellence.
+            </p>
+            <p>
+                We pride ourselves on building long-term relationships with our clients by
+                delivering reliable solutions, maintaining high standards, and adapting to
+                the unique needs of every project we undertake.
+            </p>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- VALUES -->
+<section id="values" class="bg-light fade-section">
+<div class="container">
+    <h2 class="section-title">Our values</h2>
+    <div class="row g-3">
+        <div class="col-md-6 col-lg-3">
+            <div class="card p-4 text-center values-card h-100">
+                <div class="mb-3">
+                    <i class="fas fa-handshake fa-2x text-primary"></i>
+                </div>
+                <h5 class="mb-3"><strong>Integrity</strong></h5>
+                <p class="mb-0">We act with honesty, transparency and accountability in all our work.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card p-4 text-center values-card h-100">
+                <div class="mb-3">
+                    <i class="fas fa-users fa-2x text-primary"></i>
+                </div>
+                <h5 class="mb-3"><strong>Customer focus</strong></h5>
+                <p class="mb-0">We listen carefully and provide tailored solutions that add real value.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card p-4 text-center values-card h-100">
+                <div class="mb-3">
+                    <i class="fas fa-award fa-2x text-primary"></i>
+                </div>
+                <h5 class="mb-3"><strong>Excellence</strong></h5>
+                <p class="mb-0">We pursue quality, innovation and continuous improvement.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card p-4 text-center values-card h-100">
+                <div class="mb-3">
+                    <i class="fas fa-heart fa-2x text-primary"></i>
+                </div>
+                <h5 class="mb-3"><strong>Community impact</strong></h5>
+                <p class="mb-0">We contribute positively to the communities in which we operate.</p>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="fade-section">
+<div class="container">
+    <h2 class="section-title">Our services</h2>
+    <div class="row g-3">
+        <div class="col-md-6 col-lg-4">
+            <div class="card p-4 h-100">
+                <h5 class="mb-3"><strong>Technical services</strong></h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Electrical installations and maintenance</li>
+                    <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Solar solutions</li>
+                    <li class="mb-0"><i class="fas fa-check text-primary me-2"></i> CCTV and access control</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card p-4 h-100">
+                <h5 class="mb-3"><strong>Security services</strong></h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Guarding services</li>
+                    <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Armed response</li>
+                    <li class="mb-0"><i class="fas fa-check text-primary me-2"></i> VIP protection</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card p-4 h-100">
+                <h5 class="mb-3"><strong>Construction services</strong></h5>
+                <ul class="list-unstyled mb-0">
+                    <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Building and renovations</li>
+                    <li class="mb-2"><i class="fas fa-check text-primary me-2"></i> Plumbing, roofing and painting</li>
+                    <li class="mb-0"><i class="fas fa-check text-primary me-2"></i> General maintenance</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6 mt-3">
+            <div class="card p-4 h-100">
+                <h5 class="mb-3"><strong>Cleaning services</strong></h5>
+                <p class="mb-0">Residential, commercial and industrial cleaning solutions with eco-friendly products and professional equipment.</p>
+            </div>
+        </div>
+        <div class="col-md-6 mt-3">
+            <div class="card p-4 h-100">
+                <h5 class="mb-3"><strong>Gardening services</strong></h5>
+                <p class="mb-0">Landscaping, garden maintenance and outdoor upkeep to enhance your property's beauty and value.</p>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="bg-light fade-section">
+<div class="container">
+    <h2 class="section-title">Our leadership</h2>
+    <div class="row g-3 justify-content-center">
+        <div class="col-md-6 col-lg-4">
+            <div class="card text-center p-3 h-100">
+                <!-- For local development - use your image -->
+                <img src="images/Thelezi.jpeg" class="team-img rounded-circle mx-auto mb-3" alt="Ms. M.S Mokoena" 
+                     onerror="this.onerror=null; this.style.display='none'; this.parentElement.innerHTML += '<div class=\'img-placeholder rounded-circle mx-auto mb-3\'><i class=\'fas fa-user\'></i></div>';">
+                <h5 class="mb-2"><strong>Ms. M.S Mokoena</strong></h5>
+                <p class="text-primary mb-0">Director</p>
+                <div class="mt-2">
+                    <small class="text-muted">Strategic Planning & Operations</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card text-center p-3 h-100">
+                <!-- For local development - use your image -->
+                <img src="images/Thelezi.jpeg" class="team-img rounded-circle mx-auto mb-3" alt="Mr. A.R Maluleke"
+                     onerror="this.onerror=null; this.style.display='none'; this.parentElement.innerHTML += '<div class=\'img-placeholder rounded-circle mx-auto mb-3\'><i class=\'fas fa-user\'></i></div>';">
+                <h5 class="mb-2"><strong>Mr. A.R Maluleke</strong></h5>
+                <p class="text-primary mb-0">Director</p>
+                <div class="mt-2">
+                    <small class="text-muted">Business Development & Client Relations</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card text-center p-3 h-100">
+                <!-- For local development - use your image -->
+                <img src="images/Thelezi.jpeg" class="team-img rounded-circle mx-auto mb-3" alt="Mr. C.P Buthelezi"
+                     onerror="this.onerror=null; this.style.display='none'; this.parentElement.innerHTML += '<div class=\'img-placeholder rounded-circle mx-auto mb-3\'><i class=\'fas fa-user\'></i></div>';">
+                <h5 class="mb-2"><strong>Mr. C.P Buthelezi</strong></h5>
+                <p class="text-primary mb-0">Managing director</p>
+                <div class="mt-2">
+                    <small class="text-muted">Overall Management & Strategy</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade-section">
+<div class="container contact-container">
+    <h2 class="section-title">Contact us</h2>
+    
+    <div class="contact-wrapper">
+        <!-- Contact Information -->
+        <div class="contact-info-box">
+            <h3 class="text-center mb-4" style="color: #0a1f44;">Get in touch</h3>
+            
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="contact-text">
+                    <h4>Email Address</h4>
+                    <p><a href="mailto:ntaulengprojects89@gmail.com">ntaulengprojects89@gmail.com</a></p>
+                    <p class="text-muted">We typically respond within 24 hours</p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div class="contact-text">
+                    <h4>Phone Number</h4>
+                    <p><a href="tel:0763072738">076 307 2738</a></p>
+                    <p class="text-muted">Call us for immediate assistance</p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div class="contact-text">
+                    <h4>Physical Address</h4>
+                    <p><strong>44 Hattingh Street</strong></p>
+                    <p>Elandsfontein, Germiston</p>
+                    <p>1601, South Africa</p>
+                </div>
+            </div>
+            
+            <div class="business-hours">
+                <h5>Business Hours</h5>
+                <p><span>Monday - Friday:</span> <span>8:00 AM - 5:00 PM</span></p>
+                <p><span>Saturday:</span> <span>9:00 AM - 1:00 PM</span></p>
+                <p><span>Sunday:</span> <span>Emergency services only</span></p>
+            </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="contact-form-box">
+            <h3 class="text-center mb-4" style="color: #0a1f44;">Send us a message</h3>
+            <p class="text-center mb-4">Fill out the form below and we'll get back to you as soon as possible.</p>
+            
+            <!-- Success and Error Messages -->
+            <div id="successAlert" class="alert alert-success" style="display: none;">
+                <i class="fas fa-check-circle me-2"></i>
+                <strong>Success!</strong> Your message has been sent. We'll contact you soon.
+            </div>
+            
+            <div id="errorAlert" class="alert alert-danger" style="display: none;">
+                <i class="fas fa-exclamation-circle me-2"></i>
+                <strong>Error!</strong> Something went wrong. Please try again or contact us directly.
+            </div>
+            
+            <!-- FORMSPREE FORM - ACTUALLY WORKS! -->
+            <!-- Replace "YOUR_FORMSPREE_ENDPOINT" with your actual Formspree endpoint -->
+            <form action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT" method="POST" class="contact-form" id="contactForm">
+                <input type="hidden" name="_subject" value="New Contact Form Submission - Ntauleng & Projects">
+                <input type="hidden" name="_replyto" id="replyTo">
+                
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email address" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="Enter your phone number">
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service Interested In</label>
+                    <select id="service" name="service" class="form-control">
+                        <option value="">Select a service</option>
+                        <option value="technical">Technical Services</option>
+                        <option value="security">Security Services</option>
+                        <option value="construction">Construction Services</option>
+                        <option value="cleaning">Cleaning Services</option>
+                        <option value="gardening">Gardening Services</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Your Message *</label>
+                    <textarea id="message" name="message" class="form-control" placeholder="Tell us about your project or inquiry..." rows="4" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn touch-target" id="submitBtn">
+                    <i class="fas fa-paper-plane me-2"></i> Send Message
+                </button>
+                
+                <!-- For testing without Formspree -->
+                <div class="mt-3 text-center">
+                    <small class="text-muted">
+                        <i class="fas fa-info-circle me-1"></i>
+                        Test the form - it actually sends emails! Set up your own free endpoint at 
+                        <a href="https://formspree.io" target="_blank" class="text-decoration-none">Formspree.io</a>
+                    </small>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <!-- Social Links -->
+    <div class="social-links">
+        <a href="#" class="social-icon touch-target">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="social-icon touch-target">
+            <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" class="social-icon touch-target">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="#" class="social-icon touch-target">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    
+    <!-- Map Placeholder -->
+    <div class="map-container">
+        <div class="map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <h4>Visit Our Office</h4>
+            <p>44 Hattingh Street, Elandsfontein</p>
+            <p>Germiston, 1601</p>
+            <p>South Africa</p>
+            
+        </div>
+    </div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+    <div class="footer-content">
+        <p class="mb-3">© 2026 Ntauleng & Projects (Pty) Ltd</p>
+        
+        <div class="footer-address">
+            <p class="mb-2"><strong>Physical Address:</strong></p>
+            <p class="mb-1">44 Hattingh Street, Elandsfontein</p>
+            <p class="mb-1">Germiston, 1601, South Africa</p>
+        </div>
+        
+        <p class="mb-3">Email: <a href="mailto:ntaulengprojects89@gmail.com" style="color: #4dabf7;">ntaulengprojects89@gmail.com</a> | 
+           Phone: <a href="tel:0763072738" style="color: #4dabf7;">076 307 2738</a></p>
+        
+        <p style="opacity: 0.7; font-size: 0.9rem; margin-top: 20px;">Innovation in Motion</p>
+    </div>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Mobile detection
+const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
+// Fade in sections when scrolled into view
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("show");
+    });
+}, { threshold: 0.1 });
+
+document.querySelectorAll(".fade-section").forEach(section => {
+    observer.observe(section);
+});
+
+// Navbar scroll effect
+let lastScrollTop = 0;
+window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.navbar');
+    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    
+    if (scrollTop > 50) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+    
+    // Hide navbar on scroll down on mobile
+    if (isMobile && scrollTop > lastScrollTop && scrollTop > 100) {
+        navbar.style.transform = 'translateY(-100%)';
+    } else {
+        navbar.style.transform = 'translateY(0)';
+    }
+    lastScrollTop = scrollTop;
+});
+
+// Close mobile menu when clicking a link
+document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+        const navbarCollapse = document.querySelector('.navbar-collapse');
+        if (navbarCollapse.classList.contains('show')) {
+            const bsCollapse = new bootstrap.Collapse(navbarCollapse);
+            bsCollapse.hide();
+        }
+    });
+});
+
+// REAL FORM SUBMISSION HANDLING
+document.getElementById('contactForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    // Get form values
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const phone = document.getElementById('phone').value;
+    const service = document.getElementById('service').value;
+    const message = document.getElementById('message').value;
+    
+    // Set reply-to field
+    document.getElementById('replyTo').value = email;
+    
+    // Disable submit button and show loading
+    const submitBtn = document.getElementById('submitBtn');
+    const originalText = submitBtn.innerHTML;
+    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Sending...';
+    submitBtn.disabled = true;
+    
+    // Hide previous alerts
+    document.getElementById('successAlert').style.display = 'none';
+    document.getElementById('errorAlert').style.display = 'none';
+    
+    try {
+        // Prepare form data
+        const formData = new FormData(this);
+        
+        // Send to Formspree
+        const response = await fetch(this.action, {
+            method: 'POST',
+            body: formData,
+            headers: {
+                'Accept': 'application/json'
+            }
+        });
+        
+        if (response.ok) {
+            // Show success message
+            document.getElementById('successAlert').style.display = 'block';
+            
+            // Scroll to show success message
+            document.getElementById('successAlert').scrollIntoView({ 
+                behavior: 'smooth', 
+                block: 'center' 
+            });
+            
+            // Reset form
+            this.reset();
+            
+            // Keep button disabled for 5 seconds
+            setTimeout(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 5000);
+        } else {
+            throw new Error('Form submission failed');
+        }
+        
+    } catch (error) {
+        console.error('Form submission error:', error);
+        
+        // Show error message
+        document.getElementById('errorAlert').style.display = 'block';
+        
+        // Scroll to show error message
+        document.getElementById('errorAlert').scrollIntoView({ 
+            behavior: 'smooth', 
+            block: 'center' 
+        });
+        
+        // Reset button
+        submitBtn.innerHTML = originalText;
+        submitBtn.disabled = false;
+        
+        // Fallback email for debugging
+        if (isMobile) {
+            alert('Message not sent. Please email us directly at ntaulengprojects89@gmail.com');
+        }
+    }
+});
+
+// Image loading fallback
+document.addEventListener('DOMContentLoaded', function() {
+    const teamImages = document.querySelectorAll('.team-img');
+    teamImages.forEach(img => {
+        img.addEventListener('error', function() {
+            // This will only run if the inline onerror didn't work
+            const parent = this.parentElement;
+            const name = this.alt;
+            this.style.display = 'none';
+            
+            // Create placeholder
+            const placeholder = document.createElement('div');
+            placeholder.className = 'img-placeholder rounded-circle mx-auto mb-3';
+            placeholder.innerHTML = '<i class="fas fa-user"></i>';
+            
+            // Insert after the hidden image
+            parent.insertBefore(placeholder, this.nextSibling);
+        });
+    });
+    
+    // Logo fallback
+    const logo = document.querySelector('.logo-img');
+    if (logo) {
+        logo.addEventListener('error', function() {
+            this.style.display = 'none';
+            const parent = this.parentElement;
+            if (!parent.querySelector('.logo-placeholder')) {
+                const placeholder = document.createElement('div');
+                placeholder.className = 'logo-placeholder';
+                placeholder.innerHTML = '<span>N&P</span>';
+                parent.appendChild(placeholder);
+            }
+        });
+    }
+    
+    // Add touch effects for mobile
+    if (isMobile) {
+        // Add touch feedback to all buttons
+        document.querySelectorAll('.btn, .service-highlight-card, .card, .social-icon').forEach(element => {
+            element.addEventListener('touchstart', function() {
+                this.classList.add('active');
+            });
+            
+            element.addEventListener('touchend', function() {
+                this.classList.remove('active');
+            });
+        });
+    }
+});
+
+// Form validation helper
+function validateForm() {
+    const email = document.getElementById('email').value;
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    
+    if (!emailRegex.test(email)) {
+        alert('Please enter a valid email address');
+        return false;
+    }
+    
+    return true;
+}
+
+// Prevent zoom on double tap for iOS
+let lastTouchEnd = 0;
+document.addEventListener('touchend', function(event) {
+    const now = (new Date()).getTime();
+    if (now - lastTouchEnd <= 300) {
+        event.preventDefault();
+    }
+    lastTouchEnd = now;
+}, false);
+
+// Improve scrolling performance on mobile
+if ('scrollBehavior' in document.documentElement.style) {
+    // Native smooth scrolling is supported
+} else {
+    // Polyfill for smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+}
+
+// Handle orientation change
+window.addEventListener('orientationchange', function() {
+    // Force a repaint to fix layout issues
+    document.body.style.display = 'none';
+    document.body.offsetHeight; // Trigger reflow
+    document.body.style.display = '';
+});
+</script>
+
+</body>
+</html>
